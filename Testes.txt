@@ -1,0 +1,14 @@
+Teste 1: vitória com o menor custo (R$ 24), na ordem da opção 3
+0-1, 1-2, 4-3, 2-4, 6-5, 4-6
+Resultado: "Você gastou R$ 24. O mínimo possível era R$ 24."
+Aqui dá para ver o caso que a senhora perguntou na apresentação. O cabo 4-3 (Industrial–Jardim) é construído, mas os dois continuam apagados, porque nenhum deles está ligado na Usina. Quando entra o 2-4 (Vila Nova–Industrial), o Industrial passa a ter caminho até a Usina, e o Jardim acende junto por causa do cabo que já existia. O mesmo acontece com o 6-5 e o 4-6.
+
+Teste 2: vitória gastando mais que o mínimo (R$ 28)
+0-2, 2-1, 1-3, 3-4, 4-6, 6-5
+Resultado: "Você gastou R$ 28. O mínimo possível era R$ 24."
+
+Teste 3: derrota
+0-2, 2-1, 1-4, 4-5, 3-5
+Resultado: sobram R$ 3 e o Alto da Serra fica sem luz, porque os dois cabos que chegam nele custam R$ 6 e R$ 4. Aparece "FIM DE JOGO! O dinheiro acabou e 1 bairro(s) ficaram sem luz."
+
+Sobre a ordem da solução: a opção 3 mostra os cabos na ordem do número do bairro (do 1 ao 6), e não na ordem em que a energia vai chegando. Por isso alguns cabos aparecem antes de o bairro estar ligado na Usina. O bairro só acende quando existe um caminho de cabos até a Usina, e quem verifica isso é a busca em profundidade, que sai da Usina e marca os bairros que consegue alcançar.
