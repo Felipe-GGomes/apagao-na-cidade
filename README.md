@@ -115,4 +115,4 @@ gcc *.c -o apagao
 ## Autor
 
 Felipe Gomes
-[GitHub](https://github.com/Felipe-GGomes) | [LinkedIn](https://linkedin.com/in/felipegabriel-gomes)
+[GitHub](https://github.com/Felipe-GGomes) | [LinkedIn](https://linkedin.com/in/felipe-gabriel-gomes)
